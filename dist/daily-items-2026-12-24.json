@@ -1,0 +1,782 @@
+{
+  "items": [
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here’s the Bull Case - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjJZX3JrTEFRT056VEpsb2VmaklPZkhfWVhRcU55d1ZpcHRNbG16LUQ4WDZUZ0RMTi0zNEVQOGtwNG5DUUc0cUVRQ1cyRnZPZzVqb1VuYmRIS1FIZkNPbjdXLXh3S2RnYW1vOGdhTVJ4U09KcTlpSkxXdGg3Q2U4dkx2YmxHemhMVGZVbTVFZHZOMUNCd0laRkFWczAwSW9FVjNxczhOcmF3anJXVDVuTFVxeFlEUGwtRHNpUm1lT1g?oc=5",
+      "published": "2026-12-18T12:47:00+00:00",
+      "summary": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here’s the Bull Case 24/7 Wall St.",
+      "signals": {
+        "hard_signal": [
+          "capacity"
+        ],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "IREN Shares Slide as AI Data Center Financing Fears Deepen Across Sector - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xQ050MlNHTW92ZEF0SkIwZnVoSlZiMGh1ck0xU3RUbGNyUTRWaTZrX1pGZEVmLU9NUnBKX09iTGhPd2RsVGJPUVpqVVRERHJHOVFSVFFjLUpGcDNjVGRvSEQxV1NyVU9pRHJMeFd2TmVXcDljdXc?oc=5",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "IREN Shares Slide as AI Data Center Financing Fears Deepen Across Sector BigGo Finance",
+      "signals": {
+        "hard_signal": [
+          "financing"
+        ],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "HBM CoWoS AI Supply Chain",
+      "tags": [
+        "hbm",
+        "packaging",
+        "supply_chain"
+      ],
+      "title": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtazV4VnFaYlJCQWdBdC1iNDN0YmtNRGxkdVZZaDRGSWxtWW92RGJ1WGNPUVRwcGk4Zjg3YkFyN0ZaSDFLUC1EWDkxMzlVWk5Nd2h1N1Q0Y1NTSVBHbWJJVFdNenJ5TUF5MWlUNS1ubXJ0MExuV0NLMg?oc=5",
+      "published": "2026-12-21T17:34:38+00:00",
+      "summary": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? I/O Fund",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cowos",
+          "packaging"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "HBM CoWoS AI Supply Chain",
+      "tags": [
+        "hbm",
+        "packaging",
+        "supply_chain"
+      ],
+      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm² - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm² Tom's Hardware",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "hbm",
+          "cowos"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Former Biden Official Says U.S. Cloud Firms Still Rent Advanced AI Capacity to Chinese Customers - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFhVREF4eG1NTWx0TUE1RFp3VmxwZnZnSnRndmNQRkN4b1F0ZUh3Z0Nuc3FwVVo4RC1vQVhaY253c3cyR2VXUmZYRE1CcWplX2IyR1MtSjktTGRMbWNnLVJGcF84V2NVQmRReGhKaEZFQW9lamtfUUZyN2k3NkZCTjJnR01CdWJNUWc?oc=5",
+      "published": "2026-12-21T14:56:54+00:00",
+      "summary": "Former Biden Official Says U.S. Cloud Firms Still Rent Advanced AI Capacity to Chinese Customers Latin Times",
+      "signals": {
+        "hard_signal": [
+          "capacity"
+        ],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote - Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjRlNDlqUXA2dnZGUjJfXzFjT3BuWDZqUklaWDl0blJSNUVxcVhmYS1NZHBaYXhpc3dVWEpKOVJrd2xOaVp1OEVxZV80SXJIcHFDa3BySnkyZXM0aTVvWkZTRjNJcjZseVhUNWdZaEo5Y0MtUE13YjAtSWMwRlhtRFJJN3NCRTUwUVpPOFZWcmR1V0k3V3NSajBPR1ZWMXh3cThzcTFJY2hXV1ZrQm0tRjQxaTRTaGJEcTM4bTRXenJmNjRVYlBaN0R6U3htWjVlaEllbQ?oc=5",
+      "published": "2026-12-21T12:39:25+00:00",
+      "summary": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote Tech Times",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [
+          "export control"
+        ],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 2
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Data Center Capex Surges 95% as AI Investments Broaden - Dell'Oro Group",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkJjNDhENXM4alRxcDNnek9wbWQ3WG5Lel93WVNiU3czNGJfaXA5VXpSNDFwclVBOEs1RVJwMmo5YVBLdWlNY3U2UnZvWDBCQmw1Y2NJU2QzSU44OU01Mzdzbkx2OGt5YVZyNU1sWHQ3LU9lV2tELUdFNEJDaGFOOU5ORjRpUEhZV3dxQnhPTWt3Zw?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Data Center Capex Surges 95% as AI Investments Broaden Dell'Oro Group",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Hyperscalers to Lift Data Center Capex to $377 Billion in 2026 - Dell'Oro Group",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMXpmcjNqeEhkMjRYSFFacF93RkoxNDdCRjVXZkZtdHFqRFhnaUt5UHlIUDQ3eVZzRDJLS2dkWDhvcGZLbVpZZ0JWanhueTdyUDJQc29YaTc4ZVpSNDh5VjhWREZlU3NRZ0V3ZGpKTnBWRVY0LTVFZFZUQnRJN1FIOUswbEhrZDdXd25mRFlIbmhrWHJ6MHpuZ2Rpbw?oc=5",
+      "published": "2026-12-19T08:15:01+00:00",
+      "summary": "Hyperscalers to Lift Data Center Capex to $377 Billion in 2026 Dell'Oro Group",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
+      "published": "2026-12-22T00:16:00+00:00",
+      "summary": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers Bloomberg.com",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Japan Data Centre Curbs Would Limit Overseas Access to Computing Power - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXFrNWVyeDlsYWIyOVViNERIdWZPSzZtVFMwU3J0a0ZlNy1WV1J6MmZ4TVQtdTNmaEVXblk3T181TE5ncHFtWHprZWFXZ0o5SXNoNHJrNkZPRGY3R1IyYnVNRk5fQ3pPTU1sYUNxU0RkWjlWM3c0YTVhMTRLNjY5MVZMRVdtLU5uVHljQ3NCdzRYckMzczEzaENWMGlKaG1UYnc?oc=5",
+      "published": "2026-12-23T12:53:00+00:00",
+      "summary": "Japan Data Centre Curbs Would Limit Overseas Access to Computing Power Technology Org",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "power"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "The AI infrastructure race: Who owns the chips, data centres and computing power? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjMzTUsxLXpfNXZ0aE1zM0QxMndtaVdpbGR2SmpIR2huQzdIZDRRTTZlbFR6V18tQVhzdGdQdEs2LVhzOUJWa3NNTGcwbGZKRk04UlNid1ZpZjdMQUVnRVFobnkyaEhLcjgwMm51UU1TQ1hTamswM18yS0VDcnVwZUtRVVMzWW5jckhUTmJPekNXOGFyaUs5a2xZWnNDb1Q5Y1p5eUNMMWFubm43dGN3dUtYZk9kdGlPazN2Q2hPdG_SAcYBQVVfeXFMT1VZaVdhb0EwcWdma0k3aUQ1TVRZNUhzR29CWEhCWVBDUjZPb0MzblBEUnBBd1hPTmJJd0FWbFEwSGZ0QzZYeS03T3hZVjB3TUZQV08zbnFFUzJBM0xUY1ZZZy1rX1dUbUZCWGh0MEY5M29IZ3BiVzI1UEpVZVVNUUZKRFNRczF1Wm1XZlgxMGNwU0VBOFZ2N0xYODh6Z0pKWFNwUDFqOUhVUWFWVDd1Z0JMcFp1U0dnaHFnYk5ESFEyOGJ2SU5n?oc=5",
+      "published": "2026-12-23T09:25:42+00:00",
+      "summary": "The AI infrastructure race: Who owns the chips, data centres and computing power? Firstpost",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "power"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Congress sends AI chip tracking bill to Trump as US moves to block China from American data centers - TechSpot",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR2lYTWxfZkJTY1YyRElmZlZpcHpfcVVRalJjcTJPWFBxczNBT2RfWjZDOEt6MkxMLU80YXhoaEN6cXdpaWwwNlA5blgxM0EyRUc3VGVjX1pLcXBON1d2Qzc4RmpITHE2U0g1cjhDdzd4YlJfNGl5T3JlUTFqcjNYbWVLWi1ZcEFvajRCeUxMZlM?oc=5",
+      "published": "2026-12-22T15:16:00+00:00",
+      "summary": "Congress sends AI chip tracking bill to Trump as US moves to block China from American data centers TechSpot",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
+      "published": "2026-12-21T06:17:27+00:00",
+      "summary": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute - Caixin Global",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
+      "published": "2026-12-21T03:54:00+00:00",
+      "summary": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute Caixin Global",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Rented Chinese AI Cloud Demand Lifted Nvidia Chip Sales in Southeast Asia - WinBuzzer",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUZCa3A4dExQVVFOVUxXR1E4WEtmcjR1blVEWi0yVVVLbldpVDhJaDViT1FycnpUMHZOR3NpTnF2dVdkODBzdHdXT2wwRGVaRkhqMUJlVzdZVFFVX0RqclNBZkE1V01yR1BkSVI2ejhvS2thV0RQTUw1Y3g1RTFMMWpmZkpwdzBHemFpVnVlMFNiLWQ0Z3VVLXJsMU5DWW5KUE1pSnprSUE5QlczbHE1aVZjVlY?oc=5",
+      "published": "2026-12-21T09:37:32+00:00",
+      "summary": "Rented Chinese AI Cloud Demand Lifted Nvidia Chip Sales in Southeast Asia WinBuzzer",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2J5ZUUySVhaU3VQVDd2TEgyb29Dc1A1Z1NyN3cwTlczMEgyNmF1RFBBblNpM3QzT2c3Z21JT0NiTHI0eEJMam9NTm8wVTAwdmtSWHBtaFF1cWNSd0QzbERVeUNueXRCLTk0UmtsUk1pdWRrX0ZoUGQyQ1hQTk1qQTlMVktsdk42eTZ0ZlJHNkpTZFNiTFRmZjQ5XzA0UnNmR0HSAacBQVVfeXFMTk51d1RYODZ0WUJ0QkRzekxyTWNlVl9UbUlhU05NWER3TzczZzdZZUpOTEtTb0RJTlZCU29peGkwM0tTOWNfYXQyclk2Yk1HaWlWT1J4ZFdld1ZjVzBwZjhXdWk0N1h0SS1wel9lcGtDaG9uei0wMHRsMmpBaFgwZHpiZ053Uk9sRmh6aFRmamhucXJqdm5TSnlQV2N2TUQ3SUJzT1BQck0?oc=5",
+      "published": "2026-12-21T22:41:20+00:00",
+      "summary": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings ABC News - Breaking News, Latest News and Videos",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [
+          "export control"
+        ],
+        "ai_value_chain": []
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "GT Voice: US cloud curbs could backfire on its firms’ $730 billion AI bet - Global Times",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54MjM3cEd6ZGtEeUJKdzVWOGN2eGRvN25nVzJ5cVh0XzhTNG5mbUE4RzBvams2NHFfZ21sNHJ6SjJjcWtkYjQ2OENZVnkwVTZqTndFMUpKNzFqVC15T0xMX1ln?oc=5",
+      "published": "2026-12-22T15:11:00+00:00",
+      "summary": "GT Voice: US cloud curbs could backfire on its firms’ $730 billion AI bet Global Times",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Congress passes sweeping expansion of AI chip export controls - TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDd6QW1yNXA0WGNILXpXQnpkMGlra3E5TnU3MEllRlFtUy12akNxZkowa3g2NmdKankxT0tyc2VmaDV1a05HdEJpYmtleGRPSHlWa2swcEtGV1FVR1VvQ3JtN1BHaVBVeXlRQm0wdkRnd0U5ejNZWHZrVDlUM183YlM1RG1iSFVvZ1h4YWNQcmQ5Y01vSDdqcDR0WXNUbTR0?oc=5",
+      "published": "2026-12-21T19:02:56+00:00",
+      "summary": "Congress passes sweeping expansion of AI chip export controls TechTarget",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [
+          "export control"
+        ],
+        "ai_value_chain": []
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers - I/O Fund",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNXJGRnlXcjkzLW03RDNDTWhMRDQzYmRxRDVGTlpqMTZnQUw0aHdzQWo1eTBfUTViMFBGeEljbDNqVzRSZVVnZ0dtbDRqbkhsb1RJaVhNREFxR0gtSXdDdnhfTFBBLWtFLXBLaHdlRi1VRmJKNTQxcA?oc=5",
+      "published": "2026-12-12T15:32:32+00:00",
+      "summary": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers I/O Fund",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [
+          "export control"
+        ],
+        "ai_value_chain": []
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US Rule to Block China From US Cloud AI Compute - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2g1dUNUekpvdHo5UFdpVU5NNVdNelhEbHpwMDBvS3VJOTNvVk1ia0plMTBhajhySkhpQWRub2c2RnM4MGt3OENEQ0xEUFRZTHl3UllKWktIZHgzQ1BVUVRpWGJ5QmV6YW00c3YtMHVJWkpDVTJLRzZxOTlITHM1YTJ4VFFpZkxmMDFvUDA2UkV5Mlh3RXFSc1pYaF9icGVzcTJ2N3prX2RiQ2RENldjQ3JuUVUyZjgyWUFGMzRaWkJtUEY2OUZtWEFrcmVKWlBLRnc?oc=5",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "US Rule to Block China From US Cloud AI Compute explainx.ai",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "cloud"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Data Center Pause: 1 Year, 5 Conditions, Chip Curb Clash - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdG1aNDFxMGhfRjk4d3R6MVpOOGkway1oOWpMQzdwcm5wX1M2WUxWQ2JrZHpjXzR6c0ltdjhaaFA5WktQaWxhemxWUkJzNFF4WGptVG1kUXk4OHlRQUNmTkFmc2tjWE0wcGRQd1VzSWM2OUhFYjI4dkthSXdIS083TEhnMDlod2hQT2ttcmdEY1ZfREFrSTJZSXVLMXh2dDZod05PbGl2Yw?oc=5",
+      "published": "2026-12-15T12:31:46+00:00",
+      "summary": "Data Center Pause: 1 Year, 5 Conditions, Chip Curb Clash shattered.io",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute - The Information",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZy1ZZko4WW1ub0ZIdzlxTERDVGxDME42LTRubU1ITUpXeld6dmxEUG1jWmV2VWxMcTR2NjRiZEptaTB2SjBSZC01cXhBSHNnMFR5RldaMU5HSlhVUzVFZlBzem1FbUdqZEQ5d2thelFqN3Qtalc5VXZXUXlvS3ZsMFhTN1FNU3p1cVFHdy13bllER1I3THJ6UGpB?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute The Information",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [
+          "cut"
+        ],
+        "ai_value_chain": []
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "China AI Firms Turn to U.S. Data Centers as Chip Curbs Tighten - Businesskorea",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LcjdXUEFyX1l2VWZsMUdEeEFtc1ZyZURUeDE3QXRSNTEwOUJxT0k5X2Q0S3R4NHV4RGFZWDNzaDhBWHBaMi1ZdGVUSmR5NkhJdnBhbDF0TVBOSFRxWG9QZFhDYXltWS1ISGRwSWdVTXBwSlNM?oc=5",
+      "published": "2026-12-11T01:12:24+00:00",
+      "summary": "China AI Firms Turn to U.S. Data Centers as Chip Curbs Tighten Businesskorea",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": [
+          "data center"
+        ]
+      },
+      "signal_score": 1
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5",
+      "published": "2026-12-22T07:00:00+00:00",
+      "summary": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 Morningstar",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
+      "published": "2026-12-17T06:00:01+00:00",
+      "summary": "Wall Street is growing wary of AI debt. Here’s what it will still finance CNBC",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZ1RmEwZ25UX1dsMTJqdzZHaC0tV2RYUmxhUWpadGMtTmJjd0dGVEVtRndYRkVGS0xINmZ3Tkd3V1NaNi1QM3BQUDhzNDdrV1Y1UVg4TEFhZzJGNlpQa2dRVW1sYTg2dlBBRzZNWFBZSERCOUYyX2NZbEYtUGVUdE9hdjFBSlVEZ1BhVkplNExCVm4xRXp3WWZMUWFwRFZYRzZObg?oc=5",
+      "published": "2026-12-21T14:58:02+00:00",
+      "summary": "Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) Seeking Alpha",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Oracle leans into usage-based pricing as capex jumps - CFO Dive",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2JUWEVXeHBkV04zSjRNc2ZGZ0VGOEtBaTRjbzhLc3pBNmw0TjEyTDFVdHk5MDVvallEajhEOHhlaGFHY1NkWF9RNVYtQUtvSFBCWWFSUHdxSjkweGsyb0FPV1JSSFZ2cy1sM0M5WnloV2RSaDJMRnA4NlJ6NDdTQnR1cFN6aERtVTBRS1lVWEk3UQ?oc=5",
+      "published": "2026-12-15T20:49:20+00:00",
+      "summary": "Oracle leans into usage-based pricing as capex jumps CFO Dive",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "Barclays Poll: Three-Quarters of Investors See AI Capex Peaking by 2028 as $1.4T Forecast Doubted - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQOGZoNjlTanN3aUJkeTZRTHd3QzkyZHBMdEhHWjN5d3BJbkExakFfZTVPLXVxVlRURVRWQjZrM0JSSlowWUpWRmRUT3V3bmktNmtGeVhZVE8yNW10OE9ONHRjWHgwby1hVHVIMWlIVUVhZ2ctWEE?oc=5",
+      "published": "2026-12-22T15:35:00+00:00",
+      "summary": "Barclays Poll: Three-Quarters of Investors See AI Capex Peaking by 2028 as $1.4T Forecast Doubted BigGo Finance",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "AI Data Center Capex",
+      "tags": [
+        "data_center",
+        "capex",
+        "power"
+      ],
+      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYmhtQXlZRGV5WVdmZ3BYSUMtOXhtdVRuNlRXRDd6a0x5X1FNbnp0VjdNLXVscU5oUGw4WFBGOGl5WTlxcXF3ZXFzOXpzQ1QyS1NSVGhvSHp1S2hhdmpnd3VwZFhrUWhGVF9aSVctWjBOa3V1NUJUWG9hWGZZbFNqS2RmNmFzTFdpY3U1RkpEMVFoSVVSbE1QTDNPcmVxT3lyMHVlMDJHUzEzVjMtRE0tOG1KenljTmVsZkNZOTlvSEVGZHNwaHNuRHFVWXJXcy1IMV85ZU1JNGlGaDhaRVEtUGxwbFVPNTdT?oc=5",
+      "published": "2026-12-17T08:57:29+00:00",
+      "summary": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says TradingView",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Intel reportedly lands up to $22B in China AI chip commitments - TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVVXdG9keUF3RWs1X25OTE9haU9JZXRad3JaamlCY3BJM1VPTUluTWRJU0I4aDMxMzRKZER3RUVEWmlET05VX3RPSV9ZcDItUFNFZ3hwcGhWSzcwU2ZBdWhDUVllVUhsektSc2ZucGFRWlJRbEZUbFFGd0xTZXJDbjVPQ0xtODBoa2dIbnVLVmgzRDZ3T0JLTXpCRnNVUXM2SjY0?oc=5",
+      "published": "2026-12-23T09:21:58+00:00",
+      "summary": "Intel reportedly lands up to $22B in China AI chip commitments TechTarget",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5",
+      "published": "2026-12-21T19:30:00+00:00",
+      "summary": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil CBS News",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5",
+      "published": "2026-12-17T22:58:06+00:00",
+      "summary": "How China Obtained Export-Controlled AI Chips—and How to Stop It Council on Foreign Relations",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US AI Chip Export Rule: 5 Countries, From November 19 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3pnaXJsS3FrMHFzcW5VSHo0eFNjUF91NXNWU0dEeE1HMjJGSGJrZElJQVdXbEZrYU5WQ0EtSlNPellHbHpUUHotaUhBSHdCdDlPeDd1ZjVWcWxRaFNZNWJ6UktLNFFUeFVIRHJSaVAxdXltelRCbW9rX0UxSEtHbF9ya3hXMUh1TEZvZXRrckFNZw?oc=5",
+      "published": "2026-12-19T10:08:26+00:00",
+      "summary": "US AI Chip Export Rule: 5 Countries, From November 19 shattered.io",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US Senate Passes Bill to Curb AI Chip Exports to China - Investing News Network",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wUWx4WFlpdndZcXZZaXA5Z1JIRXFTNWY5enNHY2dSVVdJQkpEdDVZamVXWGg0NzJxRmRnRkQwMXBzbnBZV01yZ3hzNVdSSWJhRExmV1V5TUNNWkY4czRiRlRn?oc=5",
+      "published": "2026-12-22T15:28:00+00:00",
+      "summary": "US Senate Passes Bill to Curb AI Chip Exports to China Investing News Network",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Why Securing AI Chips Requires Knowing the End User - The National Interest",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakQxemV2YmNOZDB3NlNUaHZRaTZnQkg3d3lVaFJOeDlxRC10N3hFQWk0TmJqLXpRaXZiTmUwbVdsaFJnOWpyeHpob3c2bHczWW0yWFRRQU8tNTNaWGZWdXFJM3hXSTF4ZHVXLTFmbW5meVZoZmY0ZVR4Y3hZaWJmejBFWE55MWtGU3A5MW9kcEVqTTRLWmRNdUpB?oc=5",
+      "published": "2026-12-18T20:12:23+00:00",
+      "summary": "Why Securing AI Chips Requires Knowing the End User The National Interest",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US chip blacklist widens to second-tier firms, testing Asia’s data centre hubs - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlgzN0hldkxrNWUxUTZRNWtEOVdQY0E4RFh1aVBCUFpYV0M0TXJsVHZ0VGdDREhMNmd6b1pwMnB4V3c5NHFMZXlHczAwMEhsc2FSamxCcnhPSUVINmM5SnFkMTZUenQ1WFg5QjhVbUJYUWY2aFFhdWkweURtemJIaTNMRFZYU1FEUlBHbHpMSDlsU2dhd0xmTHEyakJ4QUdLNDY2Zlp1cmZmQlZRRnFv?oc=5",
+      "published": "2026-12-23T13:30:00+00:00",
+      "summary": "US chip blacklist widens to second-tier firms, testing Asia’s data centre hubs The Straits Times",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Malaysia: 117 Data Centre Projects Must Meet US Chip Rules - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWNYVk5fU29IR3BCYUcyYVg2SE1ZbWNoQ3pNYm9BX3V6TzVrMDhtaDY5Y2JadC1qd0h4VWRZLWhxRGlORnhRakRXRlI3WmFCWW9YanBtQWdOX2I1LTFEaGRuWFpoT1h2dkhHVndJYXg3LXJ4LU1MQ0l6RWdHX3lOYU5YUk9XXzNiZUE?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Malaysia: 117 Data Centre Projects Must Meet US Chip Rules shattered.io",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "US AI chip curbs on China freeze Southeast Asia data centre projects: sources - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbTQwaWgyNlJudy1qclVCNWRPbkw2bnB6bFFIdzVxUWRfaEhNdDBqNjNMd3MtbXVoZVJ0UmNmUGJ3LUtVTTBTcHRmdkNjRElRcU4ySzlaRXd6VkRzbi1YMWIwSEowT2w0aDEtb1VQQjdObGxwVkpObHFab2JMX1VYeFkwcld1Q1lGM1d4dl9PcVRBU3VFSlhwZ2JCdlU3Zko1aGhnNUhiNHFZSkNPbjZlYk1sVVhSU0pIZFpwWFotUk5fVER3UHl0aTZ5R0zSAcwBQVVfeXFMT2ltOS14ZVdxLWwwUEpTR1BjN0VpdHNYRjh1S3VKZmpwdGxIVEU2c3hPWkN0ZHN5bDJsOWlQa051d3N1a09mVlh5bDlNVTBSazE5cE9wS2hLNFpNNThHbTNyRGhqVUhOSUhMY2FXWHZDNThuRDVDRWtkalNFcjFfZnJvR3pPdXljRXVSSFVOVzZCTlc5Vks1bFBtTFp2ZE1iU0hHQzJEWkEyTXVCWXF4T2c2a3BLelpZaGo1UHd0cEhURS1HLWhHMXdoYWRr?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "US AI chip curbs on China freeze Southeast Asia data centre projects: sources South China Morning Post",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Hawley's No AI Chips to China Act: 4 Bans Explained - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMk9NY1VqTEI3d1VPN3RVMlVudWltSVdUb0t3ckczVUp3OUhUWnJVYmJfUDRaekxCSmtoZnE1Qk5WSFFsT0hpSFpNN3pkOHRLOHJNLWdtcE9jaHdHOWprR0NNZHVFblRmd2NZdk9nWGR3SVRRYnF5Y3ZucHhYUmdUQlRmbjdPMlRVdktUdTJadGU?oc=5",
+      "published": "2026-12-16T02:28:11+00:00",
+      "summary": "Hawley's No AI Chips to China Act: 4 Bans Explained shattered.io",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    },
+    {
+      "feed": "China AI Infrastructure",
+      "tags": [
+        "china_ai",
+        "cloud",
+        "chips"
+      ],
+      "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Nvidia trades chip sales for rentals, taking on risks of aging hardware Reuters",
+      "signals": {
+        "hard_signal": [],
+        "risk_signal": [],
+        "ai_value_chain": []
+      },
+      "signal_score": 0
+    }
+  ],
+  "errors": [],
+  "lookback_days": 14
+}
